@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment
+.env
+
+# Logs
+*.log
+logs/
+
+# Docker
+docker_logs_filtered.log
+docker_containers_status.log
+
+# OS
+.DS_Store
+Thumbs.db
